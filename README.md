@@ -1,140 +1,198 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07070A,50:111827,100:7C3AED&text=ZADDY&fontColor=FFFFFF&fontSize=72&fontAlignY=38&desc=Building%20bold%20digital%20products%20that%20feel%20premium&descAlignY=60&animation=fadeIn" alt="Zaddy profile banner" />
+<img src="https://github.com/zaddy6969.png" width="150" alt="Zaddy profile" />
 
-### Product Builder · Web Developer · AI & Web3 Explorer
+<br/>
 
-I turn ambitious ideas into polished, responsive, launch-ready digital experiences.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:050505,45:111111,100:C9A84C&text=ZADDY&fontColor=FFFFFF&fontSize=68&fontAlignY=40&desc=PRODUCT%20BUILDER%20%C2%B7%20WEB%20DEVELOPER%20%C2%B7%20AI%20%26%20WEB3&descAlignY=67&descSize=17&animation=fadeIn" alt="Zaddy banner" />
 
-[![Profile Views](https://komarev.com/ghpvc/?username=zaddy6969&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge)](https://github.com/zaddy6969)
-[![GitHub Followers](https://img.shields.io/github/followers/zaddy6969?label=FOLLOWERS&style=for-the-badge&logo=github&color=111827)](https://github.com/zaddy6969?tab=followers)
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=C9A84C&center=true&vCenter=true&width=760&lines=Building+premium+digital+products;Turning+bold+ideas+into+launch-ready+experiences;Design+that+earns+attention.+Functionality+that+earns+trust." alt="Typing introduction" />
+
+<br/>
+
+<a href="https://github.com/zaddy6969?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-111111?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+</a>
+<a href="https://github.com/zaddy6969/zaddy6969/issues/new">
+  <img src="https://img.shields.io/badge/START%20A%20CONVERSATION-C9A84C?style=for-the-badge&logo=github&logoColor=111111" alt="Start a conversation" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=zaddy6969&label=PROFILE%20VIEWS&color=C9A84C&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/zaddy6969?label=FOLLOWERS&style=flat-square&logo=github&color=111111" alt="GitHub followers" />
 
 </div>
 
-## About Me
+---
 
-```text
-I build products at the intersection of design, technology, and business.
-My focus is not just making websites work—it is making them memorable.
-```
+## The Work
 
-- Building **premium web experiences** with strong visual identity and responsive UX
-- Exploring **AI-powered products, Web3, wallets, and on-chain experiences**
-- Creating digital platforms for **hospitality, security, printing, and service brands**
-- Focused on clean execution, real functionality, and production-ready presentation
-- Based in **India** and building for a global audience
+I build digital products at the intersection of **design, technology, and business**.
 
-## Featured Builds
+My work spans premium websites, AI-assisted products, Web3 experiences, hospitality brands, service businesses, security platforms, printing, and digital growth. Every project is shaped around one standard:
+
+> **It should look exceptional, work properly, and be ready for the real world.**
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [Arc AI Wallet](https://github.com/zaddy6969/ARC-AI-WALLET)
+### Design
 
-A premium Arc wallet dashboard with real USDC send, receive and bridge flows, live activity, wallet connectivity, and an AI assistant.
-
-**Stack:** Next.js · React · Arc App Kit · OpenAI · wagmi · viem
+Distinct visual systems, strong typography, responsive layouts, motion, and polished interaction details.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [KESAR](https://github.com/zaddy6969/KESAR)
+### Engineering
 
-A cinematic restaurant website with editorial layouts, responsive navigation, live India-time status, subtle motion, and accessibility support.
-
-**Focus:** Luxury UI · Hospitality · Responsive Design
+Fast, accessible, maintainable products built with modern frontend tools and practical integrations.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [House of Saara](https://github.com/zaddy6969/house-of-saara)
+### Launch
 
-A premium catering experience for weddings, private celebrations, and corporate events, featuring menu concepts and an event brief planner.
-
-**Focus:** Catering · Brand Storytelling · Conversion UX
-
-</td>
-<td width="50%" valign="top">
-
-### [Genius Security Systems](https://github.com/zaddy6969/GSS)
-
-A branded security-solutions website with interactive service categories, responsive UI, enquiry flows, and business-focused content.
-
-**Stack:** HTML · CSS · JavaScript
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [INKBYTE](https://github.com/zaddy6969/INKBYTE)
-
-A growing creative platform bringing together premium printing, branding, digital marketing, campaign strategy, and lead-generation services.
-
-**Focus:** Creative Services · Marketing · Business Growth
-
-</td>
-<td width="50%" valign="top">
-
-### What I Build Next
-
-AI-assisted products, standout business websites, conversion-focused experiences, and digital brands that are ready to launch—not just demo.
-
-**Open to:** Collaborations · Product Ideas · Creative Technology
+Production-minded execution, deployment, iteration, conversion thinking, and business-focused outcomes.
 
 </td>
 </tr>
 </table>
 
-## Technology & Tools
+---
+
+## Selected Projects
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,git,github,vercel,vscode&perline=10" alt="Technology stack" />
+<a href="https://github.com/zaddy6969/ARC-AI-WALLET">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&repo=ARC-AI-WALLET&hide_border=true&bg_color=0D0D0D&title_color=C9A84C&text_color=D1D5DB&icon_color=C9A84C" alt="Arc AI Wallet" />
+</a>
+<a href="https://github.com/zaddy6969/KESAR">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&repo=KESAR&hide_border=true&bg_color=0D0D0D&title_color=C9A84C&text_color=D1D5DB&icon_color=C9A84C" alt="KESAR" />
+</a>
+
+<a href="https://github.com/zaddy6969/house-of-saara">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&repo=house-of-saara&hide_border=true&bg_color=0D0D0D&title_color=C9A84C&text_color=D1D5DB&icon_color=C9A84C" alt="House of Saara" />
+</a>
+<a href="https://github.com/zaddy6969/GSS">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&repo=GSS&hide_border=true&bg_color=0D0D0D&title_color=C9A84C&text_color=D1D5DB&icon_color=C9A84C" alt="Genius Security Systems" />
+</a>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Arc AI Wallet
+
+A focused Arc wallet experience with real USDC send, receive and bridge flows, wallet connectivity, live activity, and an AI assistant.
+
+`Next.js` `React` `Arc App Kit` `OpenAI` `wagmi` `viem`
+
+</td>
+<td width="50%" valign="top">
+
+### KESAR
+
+A cinematic restaurant platform combining editorial storytelling, premium menu presentation, live status, responsive navigation, and accessibility.
+
+`Luxury UI` `Hospitality` `Responsive UX` `Motion`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### House of Saara
+
+A refined catering experience for weddings, celebrations, and corporate events with curated menus and an event brief planner.
+
+`Brand Storytelling` `Catering` `Conversion UX` `SEO`
+
+</td>
+<td width="50%" valign="top">
+
+### Genius Security Systems
+
+A business-focused security solutions website with interactive service categories, responsive content, and enquiry-driven user flows.
+
+`HTML` `CSS` `JavaScript` `Lead Generation`
+
+</td>
+</tr>
+</table>
+
+### More From the Studio
+
+- **[INKBYTE](https://github.com/zaddy6969/INKBYTE)** — printing, branding, marketing, campaign strategy, and lead-generation services.
+- **[NEXORAWEB](https://github.com/zaddy6969/NEXORAWEB)** — private product and web experimentation workspace.
+
+---
+
+## Technology
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,git,github,vercel,vscode&theme=dark&perline=10" alt="Core technology stack" />
 
 <br/><br/>
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Web3](https://img.shields.io/badge/Web3-111827?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-7C3AED?style=for-the-badge&logo=cssdesignawards&logoColor=white)
-![UI/UX](https://img.shields.io/badge/UI%2FUX-EC4899?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Production_on_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<img src="https://img.shields.io/badge/OPENAI-111111?style=for-the-badge&logo=openai&logoColor=C9A84C" alt="OpenAI" />
+<img src="https://img.shields.io/badge/WEB3-111111?style=for-the-badge&logo=web3dotjs&logoColor=C9A84C" alt="Web3" />
+<img src="https://img.shields.io/badge/UI%20%2F%20UX-111111?style=for-the-badge&logo=figma&logoColor=C9A84C" alt="UI UX" />
+<img src="https://img.shields.io/badge/RESPONSIVE%20DESIGN-111111?style=for-the-badge&logo=css3&logoColor=C9A84C" alt="Responsive design" />
+<img src="https://img.shields.io/badge/VERCEL-111111?style=for-the-badge&logo=vercel&logoColor=C9A84C" alt="Vercel" />
 
 </div>
 
-## GitHub Activity
+---
+
+## GitHub Signals
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=zaddy6969&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=A78BFA&text_color=9CA3AF" alt="Zaddy GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaddy6969&layout=compact&hide_border=true&bg_color=00000000&title_color=8B5CF6&text_color=9CA3AF" alt="Most used languages" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=zaddy6969&hide_border=true&background=00000000&ring=8B5CF6&fire=EC4899&currStreakLabel=8B5CF6&sideLabels=9CA3AF&dates=6B7280&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="GitHub contribution streak" />
-
-</div>
-
-## My Build Philosophy
-
-> **Premium design earns attention. Real functionality earns trust. Strong execution turns both into a product.**
-
-I care about the full experience—from the first visual impression to mobile responsiveness, interaction details, performance, accessibility, and deployment.
-
-## Let’s Connect
-
-<div align="center">
-
-Have a product idea, collaboration, or ambitious digital project?
-
-[![GitHub](https://img.shields.io/badge/Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zaddy6969?tab=repositories)
-[![Open an Issue](https://img.shields.io/badge/Start_a_Conversation-7C3AED?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/zaddy6969/zaddy6969/issues/new)
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=zaddy6969&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C9A84C&icon_color=C9A84C&text_color=D1D5DB&rank_icon=github" alt="GitHub statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaddy6969&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C9A84C&text_color=D1D5DB" alt="Most used languages" />
 
 <br/>
 
-**Building one bold idea at a time.**
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=zaddy6969&bg_color=0D0D0D&color=C9A84C&line=C9A84C&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,50:111827,100:07070A" alt="Footer wave" />
+</div>
+
+---
+
+## Operating Principles
+
+```text
+01  Premium is clarity, restraint, and detail—not decoration.
+02  A product must work beautifully on every screen.
+03  Real functionality matters more than impressive-looking demos.
+04  Strong design should support the business goal.
+05  Shipping, learning, and improving beats waiting for perfect.
+```
+
+---
+
+<div align="center">
+
+### Building one bold idea at a time.
+
+Based in **India** · Building for a global audience
+
+<br/>
+
+<a href="https://github.com/zaddy6969?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-C9A84C?style=for-the-badge&logo=github&logoColor=111111" alt="View all projects" />
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=80&section=footer&color=0:C9A84C,45:111111,100:050505" alt="Footer" />
 
 </div>
