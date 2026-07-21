@@ -74,58 +74,48 @@ I build digital products where **design, code, and business goals** work togethe
 
 ## / featured projects
 
-<div align="center">
-
-<a href="https://github.com/zaddy6969/ARC-AI-WALLET">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&amp;repo=ARC-AI-WALLET&amp;hide_border=true&amp;bg_color=081120&amp;title_color=93C5FD&amp;text_color=D1E7FF&amp;icon_color=60A5FA" alt="Arc AI Wallet" />
-</a>
-<a href="https://github.com/zaddy6969/KESAR">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&amp;repo=KESAR&amp;hide_border=true&amp;bg_color=081120&amp;title_color=93C5FD&amp;text_color=D1E7FF&amp;icon_color=60A5FA" alt="KESAR" />
-</a>
-
-<a href="https://github.com/zaddy6969/house-of-saara">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&amp;repo=house-of-saara&amp;hide_border=true&amp;bg_color=081120&amp;title_color=93C5FD&amp;text_color=D1E7FF&amp;icon_color=60A5FA" alt="House of Saara" />
-</a>
-<a href="https://github.com/zaddy6969/GSS">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zaddy6969&amp;repo=GSS&amp;hide_border=true&amp;bg_color=081120&amp;title_color=93C5FD&amp;text_color=D1E7FF&amp;icon_color=60A5FA" alt="Genius Security Systems" />
-</a>
-
-</div>
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Arc AI Wallet
+### [Arc AI Wallet](https://github.com/zaddy6969/ARC-AI-WALLET)
 A premium Arc wallet dashboard with real USDC send, receive, bridge, activity, wallet connectivity, and AI assistance.
 
 `Next.js` `React` `Arc App Kit` `OpenAI` `wagmi` `viem`
 
+[Open repository →](https://github.com/zaddy6969/ARC-AI-WALLET)
+
 </td>
 <td width="50%" valign="top">
 
-### KESAR
+### [KESAR](https://github.com/zaddy6969/KESAR)
 A cinematic restaurant experience with editorial storytelling, responsive navigation, menu presentation, motion, and accessibility.
 
 `Hospitality` `Luxury UI` `Responsive UX` `Motion`
+
+[Open repository →](https://github.com/zaddy6969/KESAR)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### House of Saara
+### [House of Saara](https://github.com/zaddy6969/house-of-saara)
 A refined catering brand experience for weddings, celebrations, and corporate events.
 
 `Brand Storytelling` `Catering` `Conversion UX` `SEO`
 
+[Open repository →](https://github.com/zaddy6969/house-of-saara)
+
 </td>
 <td width="50%" valign="top">
 
-### Genius Security Systems
+### [Genius Security Systems](https://github.com/zaddy6969/GSS)
 A business-focused security website with interactive service sections and enquiry-ready user flows.
 
 `HTML` `CSS` `JavaScript` `Lead Generation`
+
+[Open repository →](https://github.com/zaddy6969/GSS)
 
 </td>
 </tr>
