@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/zaddy6969.png" width="150" alt="Zaddy profile" />
+<img src="./assets/zaddy-blue-hacker-avatar.jpg" width="170" alt="Zaddy blue hacker avatar" />
 
 <br/>
 
